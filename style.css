@@ -14,6 +14,7 @@ background:radial-gradient(circle at 0 100%,#000 0,transparent 34%),radial-gradi
 .mailp{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
 .mail{background:#eeeadb;color:var(--ink);max-width:520px;width:100%;padding:28px 32px;box-shadow:0 10px 40px #000}
 .mail .hd{font:14px 'Courier New',monospace;color:#666;border-bottom:1px solid #bbb;padding-bottom:10px;margin-bottom:14px}
+.placeholder{margin-top:22px;padding:12px 14px;border:1px solid #9a8b68;background:#e5dfcb;color:#514a39;font:italic 16px 'EB Garamond',serif}
 .deskp{padding:30px 24px 160px;max-width:900px;margin:auto}.sub{opacity:.85;margin:4px 0 26px}
 .desk{display:flex;flex-wrap:wrap;gap:26px;align-items:flex-start}
 .fold{width:210px;min-height:140px;background:#c9ad77;color:#2a2112;padding:16px;box-shadow:3px 6px 14px #000a;transform:rotate(var(--r));cursor:pointer;position:relative;transition:.3s;font:600 20px 'Cormorant Garamond',serif;border-top:14px solid #b79a62}
